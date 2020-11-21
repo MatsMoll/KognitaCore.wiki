@@ -6,6 +6,7 @@
   - [CleaningError](./CleaningError)
   - [DatabaseMigrations](./DatabaseMigrations)
   - [DatabaseRepositories](./DatabaseRepositories)
+  - [MetricsInstanceFactory](./MetricsInstanceFactory)
   - [MultipleChoiceTask.DatabaseRepository](./MultipleChoiceTask.DatabaseRepository)
   - [MultipleChoiceTask.Submit](./MultipleChoiceTask.Submit)
   - [PracticeSession.DatabaseRepository](./PracticeSession.DatabaseRepository)

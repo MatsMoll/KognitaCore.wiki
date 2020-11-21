@@ -2,6 +2,7 @@
 
   - [DatabaseMigrations](./DatabaseMigrations):
     A class adding the different database migrations needed to run the application
+  - [MetricsInstanceFactory](./MetricsInstanceFactory)
   - [CleaningError](./CleaningError)
   - [PracticeSession.DatabaseRepository](./PracticeSession_DatabaseRepository):
     A database implementation a `PracticeSessionRepository`

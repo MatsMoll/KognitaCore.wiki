@@ -40,6 +40,12 @@ case unauthorized
 case existingUser(email: String)
 ```
 
+### `existingUsername`
+
+``` swift
+case existingUsername(username: String)
+```
+
 ### `invalidRecruterToken`
 
 ``` swift

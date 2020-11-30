@@ -100,7 +100,8 @@
   - [SubtopicRepositoring](./SubtopicRepositoring)
   - [TaskSubmitable](./TaskSubmitable)
   - [TaskSubmitResultable](./TaskSubmitResultable)
-  - [TaskResultRepositoring](./TaskResultRepositoring)
+  - [TaskResultRepositoring](./TaskResultRepositoring):
+    The functionality needed to handle task results
   - [PracticeSessionRepresentable](./PracticeSessionRepresentable)
   - [TaskSubmitResultRepresentable](./TaskSubmitResultRepresentable)
   - [TaskSolutionRepositoring](./TaskSolutionRepositoring)

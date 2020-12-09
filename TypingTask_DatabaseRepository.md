@@ -75,3 +75,9 @@ public func modifyContent(forID taskID: Task.ID) -> EventLoopFuture<TypingTask.M
 ``` swift
 public func forceDelete(taskID: Task.ID, by user: User) -> EventLoopFuture<Void>
 ```
+
+### `allTaskAnswers(for:)`
+
+``` swift
+public func allTaskAnswers(for subjectID: Subject.ID) -> EventLoopFuture<[TypingTask.AnswerResult]>
+```

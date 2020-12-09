@@ -63,3 +63,9 @@ func approve(for solutionID: TaskSolution.ID, by user: User) throws -> EventLoop
 ``` swift
 func unverifiedSolutions(in subjectID: Subject.ID, for moderator: User) throws -> EventLoopFuture<[TaskSolution.Unverified]>
 ```
+
+### solutionsFor(subjectID:​)
+
+``` swift
+func solutionsFor(subjectID: Subject.ID) -> EventLoopFuture<[TaskSolution]>
+```

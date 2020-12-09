@@ -103,3 +103,15 @@ func forceDelete(taskID: Task.ID, by user: User) -> EventLoopFuture<Void>
 
   - taskID: The task id to delete
   - user: The user deleteing the task
+
+### allTaskAnswers(for:​)
+
+Returns all the answers submitted for a given subject id
+
+``` swift
+func allTaskAnswers(for subjectID: Subject.ID) -> EventLoopFuture<[TypingTask.AnswerResult]>
+```
+
+#### Parameters
+
+  - subjectID: The id of the subject

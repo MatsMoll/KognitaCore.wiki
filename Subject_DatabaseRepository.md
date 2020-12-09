@@ -110,7 +110,7 @@ public func importContent(in subject: Subject, peerWise: [TaskPeerWise], user: U
 ### `allActive(for:)`
 
 ``` swift
-public func allActive(for user: User) throws -> EventLoopFuture<[Subject]>
+public func allActive(for userID: User.ID) -> EventLoopFuture<[Subject]>
 ```
 
 ### `subjectIDFor(taskIDs:)`

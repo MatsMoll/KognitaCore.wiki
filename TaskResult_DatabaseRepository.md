@@ -10,10 +10,10 @@ public struct DatabaseRepository: TaskResultRepositoring
 
 ## Initializers
 
-### `init(database:)`
+### `init(database:repositories:)`
 
 ``` swift
-public init(database: Database)
+public init(database: Database, repositories: RepositoriesRepresentable)
 ```
 
 ## Methods

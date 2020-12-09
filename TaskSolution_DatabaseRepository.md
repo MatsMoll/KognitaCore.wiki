@@ -38,6 +38,12 @@ public func create(from content: TaskSolution.Create.Data, by user: User?) throw
 public func solutions(for taskID: Task.ID, for user: User) -> EventLoopFuture<[TaskSolution.Response]>
 ```
 
+### `solutionsFor(subjectID:)`
+
+``` swift
+public func solutionsFor(subjectID: Subject.ID) -> EventLoopFuture<[TaskSolution]>
+```
+
 ### `upvote(for:by:)`
 
 ``` swift

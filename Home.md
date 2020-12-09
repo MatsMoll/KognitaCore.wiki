@@ -96,7 +96,8 @@
     A repository connectiong to a database
   - [SubjectTestRepositoring](./SubjectTestRepositoring):
     The functionality needed for handeling subject tests
-  - [SubjectRepositoring](./SubjectRepositoring)
+  - [SubjectRepositoring](./SubjectRepositoring):
+    The functionality needed for to controll the subject functionality
   - [SubtopicRepositoring](./SubtopicRepositoring)
   - [TaskSubmitable](./TaskSubmitable)
   - [TaskSubmitResultable](./TaskSubmitResultable)

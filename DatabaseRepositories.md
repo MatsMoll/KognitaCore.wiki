@@ -4,7 +4,7 @@ A representation of different database repositories
 This will lazely init all the repositories in order to improve performance
 
 ``` swift
-public class DatabaseRepositories: RepositoriesRepresentable
+public struct DatabaseRepositories: RepositoriesRepresentable
 ```
 
 ## Inheritance

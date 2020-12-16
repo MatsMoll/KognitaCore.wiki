@@ -88,7 +88,7 @@ func allExamsWith(subjectID: Subject.ID) -> EventLoopFuture<[Exam]>
 Returns all the exams in a subject, but also with the number of tasks the exam contains
 
 ``` swift
-func allExamsWithNumberOfTasksFor(subjectID: Subject.ID, userID: User.ID) -> EventLoopFuture<[Exam.WithCompletion]>
+func allExamsWithNumberOfTasksFor(subjectID: Subject.ID, userID: User.ID?) -> EventLoopFuture<[Exam.WithCompletion]>
 ```
 
 #### Parameters

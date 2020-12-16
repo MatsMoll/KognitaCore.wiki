@@ -164,7 +164,7 @@ public func active(subject: Subject, for user: User) throws -> EventLoopFuture<U
 ### `allSubjects(for:searchQuery:)`
 
 ``` swift
-public func allSubjects(for user: User, searchQuery: Subject.ListOverview.SearchQuery) -> EventLoopFuture<[Subject.ListOverview]>
+public func allSubjects(for userID: User.ID?, searchQuery: Subject.ListOverview.SearchQuery?) -> EventLoopFuture<[Subject.ListOverview]>
 ```
 
 ### `compendium(for:filter:for:)`

@@ -101,7 +101,7 @@ func subjectFor(topicID: Topic.ID) -> EventLoopFuture<Subject>
 Returns all subjects for a given user
 
 ``` swift
-func allSubjects(for user: User, searchQuery: Subject.ListOverview.SearchQuery) -> EventLoopFuture<[Subject.ListOverview]>
+func allSubjects(for userID: User.ID?, searchQuery: Subject.ListOverview.SearchQuery?) -> EventLoopFuture<[Subject.ListOverview]>
 ```
 
 #### Parameters

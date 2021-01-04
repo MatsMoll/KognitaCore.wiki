@@ -72,6 +72,12 @@ public func find(_ id: Int, or error: Error) -> EventLoopFuture<User>
 public func login(with user: User) throws -> EventLoopFuture<User.Login.Token>
 ```
 
+### `loginWith(feide:for:)`
+
+``` swift
+public func loginWith(feide tokenConfig: TokenConfig, for userID: User.ID) throws -> EventLoopFuture<User.Login.Token>
+```
+
 ### `logLogin(for:with:)`
 
 ``` swift
@@ -82,6 +88,12 @@ public func logLogin(for user: User, with ipAddress: String?) -> EventLoopFuture
 
 ``` swift
 public func create(from content: User.Create.Data) throws -> EventLoopFuture<User>
+```
+
+### `unsafeCreate(_:handleDuplicateSilently:)`
+
+``` swift
+public func unsafeCreate(_ user: UserRepresentable, handleDuplicateSilently: Bool) throws -> EventLoopFuture<User>
 ```
 
 ### `first(with:)`
@@ -130,4 +142,28 @@ public func verify(user: User, with token: User.VerifyEmail.Token) -> EventLoopF
 
 ``` swift
 public func verifyToken(for userID: User.ID) -> EventLoopFuture<User.VerifyEmail.Token>
+```
+
+### `saveFeide(grant:for:)`
+
+``` swift
+public func saveFeide(grant: Feide.Grant, for userID: User.ID) -> EventLoopFuture<Void>
+```
+
+### `latestFeideGrant(for:)`
+
+``` swift
+public func latestFeideGrant(for userID: User.ID) -> EventLoopFuture<Feide.Grant?>
+```
+
+### `markAsOutdated(grant:for:)`
+
+``` swift
+public func markAsOutdated(grant: Feide.Grant, for userID: User.ID) -> EventLoopFuture<Void>
+```
+
+### `latestFeideToken(for:)`
+
+``` swift
+public func latestFeideToken(for userID: User.ID) -> EventLoopFuture<User.Login.Token?>
 ```

@@ -139,14 +139,14 @@ func active(subject: Subject, for user: User) throws -> EventLoopFuture<User.Act
 Mark a subject as active
 
 ``` swift
-func mark(active subject: Subject, canPractice: Bool, for user: User) throws -> EventLoopFuture<Void>
+func mark(active subjectID: Subject.ID, canPractice: Bool, for userID: User.ID) -> EventLoopFuture<Void>
 ```
 
 #### Parameters
 
-  - subject: The subject to mark
+  - subjectID: The subject to mark
   - canPractice: If the user can practice in the subject
-  - user: The user making the request
+  - userID: The user making the request
 
 ### mark(inactive:​for:​)
 
@@ -304,3 +304,28 @@ func tasksWith(subjectID: Subject.ID, user: User, query: TaskOverviewQuery?, max
   - query: The optional query
   - maxAmount: The max amount of tasks
   - withSoftDeleted: If it should return tombstoned data
+
+### feideSubjects(for:​)
+
+``` swift
+func feideSubjects(for userID: User.ID) -> EventLoopFuture<[User.FeideSubject]>
+```
+
+### save(subjects:​for:​)
+
+``` swift
+func save(subjects: [Feide.Subject], for userID: User.ID) -> EventLoopFuture<Void>
+```
+
+### update(potensialSubjects:​for:​)
+
+Updates the different potensial relevant subjects and mark them as active if wanted
+
+``` swift
+func update(potensialSubjects: [User.FeideSubject.Update], for userID: User.ID) -> EventLoopFuture<Void>
+```
+
+#### Parameters
+
+  - potensialSubjects: If the different subjects should be marked as active
+  - userID: The user's id

@@ -140,7 +140,7 @@ public func mark(inactive subject: Subject, for user: User) throws -> EventLoopF
 ### `mark(active:canPractice:for:)`
 
 ``` swift
-public func mark(active subject: Subject, canPractice: Bool, for user: User) throws -> EventLoopFuture<Void>
+public func mark(active subjectID: Subject.ID, canPractice: Bool, for userID: User.ID) -> EventLoopFuture<Void>
 ```
 
 ### `grantModeratorPrivilege(for:in:by:)`
@@ -195,4 +195,22 @@ public func creatorTasksWith(subjectID: Subject.ID) -> EventLoopFuture<[CreatorT
 
 ``` swift
 public func tasksWith(subjectID: Subject.ID, user: User, query: TaskOverviewQuery?, maxAmount: Int?, withSoftDeleted: Bool) -> EventLoopFuture<[CreatorTaskContent]>
+```
+
+### `feideSubjects(for:)`
+
+``` swift
+public func feideSubjects(for userID: User.ID) -> EventLoopFuture<[User.FeideSubject]>
+```
+
+### `save(subjects:for:)`
+
+``` swift
+public func save(subjects: [Feide.Subject], for userID: User.ID) -> EventLoopFuture<Void>
+```
+
+### `update(potensialSubjects:for:)`
+
+``` swift
+public func update(potensialSubjects: [User.FeideSubject.Update], for userID: User.ID) -> EventLoopFuture<Void>
 ```

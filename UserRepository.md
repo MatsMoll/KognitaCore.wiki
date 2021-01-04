@@ -57,6 +57,20 @@ func create(from content: User.Create.Data) throws -> EventLoopFuture<User>
 
   - content: The content defining the new user
 
+### unsafeCreate(\_:​handleDuplicateSilently:​)
+
+Creates a `User` based on a more generalized data structure
+NB:​ This will skip some verification
+
+``` swift
+func unsafeCreate(_ user: UserRepresentable, handleDuplicateSilently: Bool) throws -> EventLoopFuture<User>
+```
+
+#### Parameters
+
+  - user: The data needed to create the user in the database
+  - handleDuplicateSilently: If if should throw an error if there is an duplicate user
+
 ### login(with:​)
 
 Login using a token based method
@@ -72,6 +86,67 @@ func login(with user: User) throws -> EventLoopFuture<User.Login.Token>
 #### Returns
 
 A future `User.Login.Token`
+
+### loginWith(feide:​for:​)
+
+Login using a feide token
+
+``` swift
+func loginWith(feide tokenConfig: TokenConfig, for userID: User.ID) throws -> EventLoopFuture<User.Login.Token>
+```
+
+#### Parameters
+
+  - tokenConfig: The token assosiated with the login
+  - userID: The id of the user assosiated with the token
+
+#### Returns
+
+A future `User.Login.Token`
+
+### saveFeide(grant:​for:​)
+
+Saves a users feide login grant, as it will be used on logout
+
+``` swift
+func saveFeide(grant: Feide.Grant, for userID: User.ID) -> EventLoopFuture<Void>
+```
+
+#### Parameters
+
+  - grant: The grant
+  - userID: The id of the user assosiated with the grant
+
+### latestFeideGrant(for:​)
+
+finds the latest grant if any
+
+``` swift
+func latestFeideGrant(for userID: User.ID) -> EventLoopFuture<Feide.Grant?>
+```
+
+#### Parameters
+
+  - userID: The user id assosiated with the grant
+
+### latestFeideToken(for:​)
+
+``` swift
+func latestFeideToken(for userID: User.ID) -> EventLoopFuture<User.Login.Token?>
+```
+
+### markAsOutdated(grant:​for:​)
+
+Marks a Feide Grant as outdated
+
+``` swift
+func markAsOutdated(grant: Feide.Grant, for userID: User.ID) -> EventLoopFuture<Void>
+```
+
+#### Parameters
+
+  - grant: The grant to mark
+  - userID: The id of the user requesting the mark
 
 ### logLogin(for:​with:​)
 

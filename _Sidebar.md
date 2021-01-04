@@ -93,9 +93,11 @@
   - [TaskSubmitable](./TaskSubmitable)
   - [TestSessionRepositoring](./TestSessionRepositoring)
   - [TestSessionRepresentable](./TestSessionRepresentable)
+  - [TokenConfig](./TokenConfig)
   - [TopicRepository](./TopicRepository)
   - [TypingTaskRepository](./TypingTaskRepository)
   - [UserRepository](./UserRepository)
+  - [UserRepresentable](./UserRepresentable)
   - [VerifyEmailSendable](./VerifyEmailSendable)
 
 </details>

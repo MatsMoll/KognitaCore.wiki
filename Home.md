@@ -118,6 +118,8 @@
     The functionality needed for a repository that handels `Topic`'s
   - [ResetPasswordRepositoring](./ResetPasswordRepositoring)
   - [VerifyEmailSendable](./VerifyEmailSendable)
+  - [UserRepresentable](./UserRepresentable)
+  - [TokenConfig](./TokenConfig)
   - [UserRepository](./UserRepository):
     A protocol defining the needed functionality for a repository handeling a `User`
 

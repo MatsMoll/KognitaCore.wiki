@@ -89,12 +89,12 @@ func evaluate(_ choises: [MultipleChoiceTaskChoice.ID], for taskID: MultipleChoi
   - choises: The selected choicies
   - taskID: The id of the task
 
-### importTask(from:​in:​examID:​)
+### importTask(from:​in:​examID:​resourceMap:​)
 
 Imports a task
 
 ``` swift
-func importTask(from taskContent: MultipleChoiceTask.Import, in subtopic: Subtopic, examID: Exam.ID?) throws -> EventLoopFuture<Void>
+func importTask(from taskContent: MultipleChoiceTask.Import, in subtopic: Subtopic, examID: Exam.ID?, resourceMap: [Resource.ID: Resource.ID]) throws -> EventLoopFuture<Void>
 ```
 
 #### Parameters
@@ -102,6 +102,7 @@ func importTask(from taskContent: MultipleChoiceTask.Import, in subtopic: Subtop
   - taskContent: The content defining the task
   - subtopic: The subtopic to import the task in
   - examID: The exam id to assosiate the task with
+  - resourceMap: A dict prev resource.id's used in the import to the saved resouces
 
 ### createAnswer(choiseID:​sessionID:​)
 

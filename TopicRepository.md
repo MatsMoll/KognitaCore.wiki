@@ -96,12 +96,12 @@ func exportTopics(in subject: Subject) throws -> EventLoopFuture<Subject.Export>
 
   - subject: The subject to export for
 
-### importContent(from:​in:​)
+### importContent(from:​in:​resourceMap:​)
 
 Import topic content into a given subject
 
 ``` swift
-func importContent(from content: Topic.Import, in subjectID: Subject.ID) -> EventLoopFuture<Void>
+func importContent(from content: Topic.Import, in subjectID: Subject.ID, resourceMap: [Resource.ID: Resource.ID]) -> EventLoopFuture<Void>
 ```
 
 #### Parameters
@@ -109,12 +109,12 @@ func importContent(from content: Topic.Import, in subjectID: Subject.ID) -> Even
   - content: The topic content to import
   - subjectID: The subject to import it into
 
-### importContent(from:​in:​)
+### importContent(from:​in:​resourceMap:​)
 
 Import the subtopic content for a gicen topic
 
 ``` swift
-func importContent(from content: Subtopic.Import, in topic: Topic) throws -> EventLoopFuture<Void>
+func importContent(from content: Subtopic.Import, in topic: Topic, resourceMap: [Resource.ID: Resource.ID]) throws -> EventLoopFuture<Void>
 ```
 
 #### Parameters

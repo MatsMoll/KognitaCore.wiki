@@ -112,6 +112,18 @@ var lectureNoteRecapRepository: LectureNoteRecapSessionRepository
 var lectureNoteTakingRepository: LectureNoteTakingSessionRepository
 ```
 
+### `resourceRepository`
+
+``` swift
+var resourceRepository: ResourceRepository
+```
+
+### `termRepository`
+
+``` swift
+var termRepository: TermRepository
+```
+
 ## Methods
 
 ### `testable(with:)`

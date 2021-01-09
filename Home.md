@@ -10,6 +10,7 @@
   - [DatabaseRepositories](./DatabaseRepositories):
     A representation of different database repositories
     This will lazely init all the repositories in order to improve performance
+  - [PageLink](./PageLink)
   - [SubjectTest.TestTask](./SubjectTest_TestTask)
   - [SubjectTest.DetailedResult](./SubjectTest_DetailedResult)
   - [SubjectTest.UserStats](./SubjectTest_UserStats)
@@ -94,6 +95,7 @@
     A repository that contains a delete functionality
   - [DatabaseConnectableRepository](./DatabaseConnectableRepository):
     A repository connectiong to a database
+  - [ResourceRepository](./ResourceRepository)
   - [SubjectTestRepositoring](./SubjectTestRepositoring):
     The functionality needed for handeling subject tests
   - [SubjectRepositoring](./SubjectRepositoring):
@@ -112,6 +114,7 @@
     The functionality needed to handle typing tasks
   - [MultipleChoiseTaskRepository](./MultipleChoiseTaskRepository):
     The functionality needed for handeling multiple choice tasks
+  - [TermRepository](./TermRepository)
   - [TestSessionRepresentable](./TestSessionRepresentable)
   - [TestSessionRepositoring](./TestSessionRepositoring)
   - [TopicRepository](./TopicRepository):

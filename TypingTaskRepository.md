@@ -39,12 +39,12 @@ func updateModelWith(id: Int, to data: TypingTask.Update.Data, by user: User) th
   - data: The updated task information
   - user: The user updating the task
 
-### importTask(from:​in:​examID:​)
+### importTask(from:​in:​examID:​resourceMap:​)
 
 Imports some task content
 
 ``` swift
-func importTask(from task: TypingTask.Import, in subtopic: Subtopic, examID: Exam.ID?) throws -> EventLoopFuture<Void>
+func importTask(from task: TypingTask.Import, in subtopic: Subtopic, examID: Exam.ID?, resourceMap: [Resource.ID: Resource.ID]) throws -> EventLoopFuture<Void>
 ```
 
 #### Parameters

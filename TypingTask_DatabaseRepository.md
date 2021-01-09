@@ -46,10 +46,10 @@ public func updateModelWith(id: Int, to data: TypingTask.Create.Data, by user: U
 public func deleteModelWith(id: Int, by user: User?) throws -> EventLoopFuture<Void>
 ```
 
-### `importTask(from:in:examID:)`
+### `importTask(from:in:examID:resourceMap:)`
 
 ``` swift
-public func importTask(from task: TypingTask.Import, in subtopic: Subtopic, examID: Exam.ID?) -> EventLoopFuture<Void>
+public func importTask(from task: TypingTask.Import, in subtopic: Subtopic, examID: Exam.ID?, resourceMap: [Resource.ID: Resource.ID]) -> EventLoopFuture<Void>
 ```
 
 ### `content(for:)`

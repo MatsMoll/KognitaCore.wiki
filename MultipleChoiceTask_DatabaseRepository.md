@@ -52,10 +52,10 @@ public func updateModelWith(id: Int, to data: MultipleChoiceTask.Update.Data, by
 public func deleteModelWith(id: Int, by user: User?) throws -> EventLoopFuture<Void>
 ```
 
-### `importTask(from:in:examID:)`
+### `importTask(from:in:examID:resourceMap:)`
 
 ``` swift
-public func importTask(from taskContent: MultipleChoiceTask.Import, in subtopic: Subtopic, examID: Exam.ID?) throws -> EventLoopFuture<Void>
+public func importTask(from taskContent: MultipleChoiceTask.Import, in subtopic: Subtopic, examID: Exam.ID?, resourceMap: [Resource.ID: Resource.ID]) throws -> EventLoopFuture<Void>
 ```
 
 ### `get(task:)`

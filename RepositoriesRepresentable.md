@@ -143,3 +143,19 @@ A repository handeling exam sessions
 ``` swift
 var examSessionRepository: ExamSessionRepository
 ```
+
+### resourceRepository
+
+A repository handeling resources
+
+``` swift
+var resourceRepository: ResourceRepository
+```
+
+### termRepository
+
+A repository handeling terms
+
+``` swift
+var termRepository: TermRepository
+```

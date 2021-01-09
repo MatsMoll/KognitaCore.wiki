@@ -132,16 +132,16 @@ public func exportTasks(in topic: Topic) throws -> EventLoopFuture<Topic.Export>
 public func exportTasks(in subtopic: Subtopic) throws -> EventLoopFuture<Subtopic.Export>
 ```
 
-### `importContent(from:in:)`
+### `importContent(from:in:resourceMap:)`
 
 ``` swift
-public func importContent(from content: Topic.Import, in subjectID: Subject.ID) -> EventLoopFuture<Void>
+public func importContent(from content: Topic.Import, in subjectID: Subject.ID, resourceMap: [Resource.ID: Resource.ID]) -> EventLoopFuture<Void>
 ```
 
-### `importContent(from:in:)`
+### `importContent(from:in:resourceMap:)`
 
 ``` swift
-public func importContent(from content: Subtopic.Import, in topic: Topic) throws -> EventLoopFuture<Void>
+public func importContent(from content: Subtopic.Import, in topic: Topic, resourceMap: [Resource.ID: Resource.ID]) throws -> EventLoopFuture<Void>
 ```
 
 ### `save(topics:forSubjectID:user:)`

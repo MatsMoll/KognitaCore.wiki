@@ -106,6 +106,12 @@ public func taskAt(index: Int, in sessionID: PracticeSession.ID) throws -> Event
 public func taskID(index: Int, in sessionID: PracticeSession.ID) -> EventLoopFuture<Task.ID>
 ```
 
+### `tasksWith(sessionID:)`
+
+``` swift
+public func tasksWith(sessionID: PracticeSession.ID) -> EventLoopFuture<[Task.ID]>
+```
+
 ### `submit(_:in:by:)`
 
 ``` swift

@@ -137,6 +137,12 @@ func taskID(index: Int, in sessionID: PracticeSession.ID) -> EventLoopFuture<Tas
   - index: The task index in the session
   - sessionID: The session id
 
+### tasksWith(sessionID:​)
+
+``` swift
+func tasksWith(sessionID: PracticeSession.ID) -> EventLoopFuture<[Task.ID]>
+```
+
 ### getResult(for:​)
 
 Returnting the results for a session id

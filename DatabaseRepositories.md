@@ -114,3 +114,15 @@ var examRepository: ExamRepository
 ``` swift
 var examSessionRepository: ExamSessionRepository
 ```
+
+### `resourceRepository`
+
+``` swift
+var resourceRepository: ResourceRepository
+```
+
+### `termRepository`
+
+``` swift
+var termRepository: TermRepository
+```

@@ -36,6 +36,24 @@ func generateMultipleChoiceTasksWith(termIDs: Set<Term.ID>, toSubtopicID subtopi
 func allWith(subtopicID: Subtopic.ID) -> EventLoopFuture<[Term]>
 ```
 
+### allWith(subtopicIDs:​)
+
+``` swift
+func allWith(subtopicIDs: Set<Subtopic.ID>) -> EventLoopFuture<[Term]>
+```
+
+### allWith(subjectID:​)
+
+``` swift
+func allWith(subjectID: Subject.ID) -> EventLoopFuture<[Term]>
+```
+
+### with(id:​)
+
+``` swift
+func with(id: Term.ID) -> EventLoopFuture<Term>
+```
+
 ### importContent(term:​for:​resourceMap:​)
 
 ``` swift

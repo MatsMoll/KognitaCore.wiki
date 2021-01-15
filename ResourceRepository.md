@@ -42,6 +42,12 @@ func disconnect(subtopicID: Subtopic.ID, from resourceID: Resource.ID) -> EventL
 func resourcesFor(subtopicID: Subtopic.ID) -> EventLoopFuture<[Resource]>
 ```
 
+### resourcesFor(topicID:​)
+
+``` swift
+func resourcesFor(topicID: Topic.ID) -> EventLoopFuture<[Resource]>
+```
+
 ### connect(taskID:​to:​)
 
 ``` swift

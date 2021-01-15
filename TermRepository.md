@@ -42,6 +42,12 @@ func allWith(subtopicID: Subtopic.ID) -> EventLoopFuture<[Term]>
 func allWith(subtopicIDs: Set<Subtopic.ID>) -> EventLoopFuture<[Term]>
 ```
 
+### allWith(topicID:​)
+
+``` swift
+func allWith(topicID: Topic.ID) -> EventLoopFuture<[Term]>
+```
+
 ### allWith(subjectID:​)
 
 ``` swift

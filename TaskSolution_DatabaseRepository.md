@@ -1,7 +1,7 @@
 # TaskSolution.DatabaseRepository
 
 ``` swift
-public struct DatabaseRepository: TaskSolutionRepositoring, DatabaseConnectableRepository
+public struct DatabaseRepository: TaskSolutionRepositoring, DatabaseConnectableRepository 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct DatabaseRepository: TaskSolutionRepositoring, DatabaseConnectableR
 ### `init(database:userRepository:)`
 
 ``` swift
-public init(database: Database, userRepository: UserRepository)
+public init(database: Database, userRepository: UserRepository) 
 ```
 
 ## Properties
@@ -21,7 +21,7 @@ public init(database: Database, userRepository: UserRepository)
 ### `database`
 
 ``` swift
-let database: Database
+public let database: Database
 ```
 
 ## Methods
@@ -29,49 +29,49 @@ let database: Database
 ### `create(from:by:)`
 
 ``` swift
-public func create(from content: TaskSolution.Create.Data, by user: User?) throws -> EventLoopFuture<TaskSolution>
+public func create(from content: TaskSolution.Create.Data, by user: User?) throws -> EventLoopFuture<TaskSolution> 
 ```
 
 ### `solutions(for:for:)`
 
 ``` swift
-public func solutions(for taskID: Task.ID, for user: User) -> EventLoopFuture<[TaskSolution.Response]>
+public func solutions(for taskID: Task.ID, for user: User) -> EventLoopFuture<[TaskSolution.Response]> 
 ```
 
 ### `solutionsFor(subjectID:)`
 
 ``` swift
-public func solutionsFor(subjectID: Subject.ID) -> EventLoopFuture<[TaskSolution]>
+public func solutionsFor(subjectID: Subject.ID) -> EventLoopFuture<[TaskSolution]> 
 ```
 
 ### `upvote(for:by:)`
 
 ``` swift
-public func upvote(for solutionID: TaskSolution.ID, by user: User) throws -> EventLoopFuture<Void>
+public func upvote(for solutionID: TaskSolution.ID, by user: User) throws -> EventLoopFuture<Void> 
 ```
 
 ### `revokeVote(for:by:)`
 
 ``` swift
-public func revokeVote(for solutionID: TaskSolution.ID, by user: User) throws -> EventLoopFuture<Void>
+public func revokeVote(for solutionID: TaskSolution.ID, by user: User) throws -> EventLoopFuture<Void> 
 ```
 
 ### `updateModelWith(id:to:by:)`
 
 ``` swift
-public func updateModelWith(id: Int, to data: TaskSolution.Update.Data, by user: User) throws -> EventLoopFuture<TaskSolution>
+public func updateModelWith(id: Int, to data: TaskSolution.Update.Data, by user: User) throws -> EventLoopFuture<TaskSolution> 
 ```
 
 ### `deleteModelWith(id:by:)`
 
 ``` swift
-public func deleteModelWith(id: Int, by user: User?) throws -> EventLoopFuture<Void>
+public func deleteModelWith(id: Int, by user: User?) throws -> EventLoopFuture<Void> 
 ```
 
 ### `approve(for:by:)`
 
 ``` swift
-public func approve(for solutionID: TaskSolution.ID, by user: User) throws -> EventLoopFuture<Void>
+public func approve(for solutionID: TaskSolution.ID, by user: User) throws -> EventLoopFuture<Void> 
 ```
 
 ### `unverifiedSolutions(in:for:)`
@@ -79,5 +79,5 @@ public func approve(for solutionID: TaskSolution.ID, by user: User) throws -> Ev
 Should be in `TaskSolutionRepositoring`
 
 ``` swift
-public func unverifiedSolutions(in subjectID: Subject.ID, for moderator: User) throws -> EventLoopFuture<[TaskSolution.Unverified]>
+public func unverifiedSolutions(in subjectID: Subject.ID, for moderator: User) throws -> EventLoopFuture<[TaskSolution.Unverified]> 
 ```

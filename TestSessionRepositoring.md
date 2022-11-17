@@ -1,7 +1,7 @@
 # TestSessionRepositoring
 
 ``` swift
-public protocol TestSessionRepositoring
+public protocol TestSessionRepositoring 
 ```
 
 ## Requirements

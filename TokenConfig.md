@@ -1,7 +1,7 @@
 # TokenConfig
 
 ``` swift
-public protocol TokenConfig
+public protocol TokenConfig 
 ```
 
 ## Requirements
@@ -9,11 +9,11 @@ public protocol TokenConfig
 ### token
 
 ``` swift
-var token: String
+var token: String 
 ```
 
 ### expiresAt
 
 ``` swift
-var expiresAt: Date
+var expiresAt: Date 
 ```

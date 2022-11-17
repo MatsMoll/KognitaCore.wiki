@@ -1,7 +1,7 @@
 # TestSessionRepositoringError
 
 ``` swift
-public enum TestSessionRepositoringError
+public enum TestSessionRepositoringError: Error 
 ```
 
 ## Inheritance

@@ -3,7 +3,7 @@
 The functionality needed for handeling subject tests
 
 ``` swift
-public protocol SubjectTestRepositoring: DeleteModelRepository
+public protocol SubjectTestRepositoring: DeleteModelRepository 
 ```
 
 ## Inheritance

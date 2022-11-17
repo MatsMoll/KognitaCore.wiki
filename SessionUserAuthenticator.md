@@ -1,7 +1,7 @@
 # SessionUserAuthenticator
 
 ``` swift
-public struct SessionUserAuthenticator: SessionAuthenticator
+public struct SessionUserAuthenticator: SessionAuthenticator 
 ```
 
 ## Inheritance
@@ -21,5 +21,5 @@ public typealias User = KognitaModels.User
 ### `authenticate(sessionID:for:)`
 
 ``` swift
-public func authenticate(sessionID: User.ID, for request: Request) -> EventLoopFuture<Void>
+public func authenticate(sessionID: User.ID, for request: Request) -> EventLoopFuture<Void> 
 ```

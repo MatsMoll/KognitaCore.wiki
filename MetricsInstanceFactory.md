@@ -1,7 +1,7 @@
 # MetricsInstanceFactory
 
 ``` swift
-public struct MetricsInstanceFactory
+public struct MetricsInstanceFactory 
 ```
 
 ## Methods
@@ -9,5 +9,5 @@ public struct MetricsInstanceFactory
 ### `use(factory:)`
 
 ``` swift
-public mutating func use(factory: @escaping (Request) -> MetricsFactory)
+public mutating func use(factory: @escaping (Request) -> MetricsFactory) 
 ```

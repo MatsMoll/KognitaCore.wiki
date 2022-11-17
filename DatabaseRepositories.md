@@ -4,7 +4,7 @@ A representation of different database repositories
 This will lazely init all the repositories in order to improve performance
 
 ``` swift
-public struct DatabaseRepositories: RepositoriesRepresentable
+public struct DatabaseRepositories: RepositoriesRepresentable 
 ```
 
 ## Inheritance
@@ -16,113 +16,113 @@ public struct DatabaseRepositories: RepositoriesRepresentable
 ### `subjectRepository`
 
 ``` swift
-var subjectRepository: SubjectRepositoring
+public var subjectRepository: SubjectRepositoring 
 ```
 
 ### `topicRepository`
 
 ``` swift
-var topicRepository: TopicRepository
+public var topicRepository: TopicRepository 
 ```
 
 ### `subjectTestRepository`
 
 ``` swift
-var subjectTestRepository: SubjectTestRepositoring
+public var subjectTestRepository: SubjectTestRepositoring 
 ```
 
 ### `userRepository`
 
 ``` swift
-var userRepository: UserRepository
+public var userRepository: UserRepository 
 ```
 
 ### `subtopicRepository`
 
 ``` swift
-var subtopicRepository: SubtopicRepositoring
+public var subtopicRepository: SubtopicRepositoring 
 ```
 
 ### `testSessionRepository`
 
 ``` swift
-var testSessionRepository: TestSessionRepositoring
+public var testSessionRepository: TestSessionRepositoring 
 ```
 
 ### `practiceSessionRepository`
 
 ``` swift
-var practiceSessionRepository: PracticeSessionRepository
+public var practiceSessionRepository: PracticeSessionRepository 
 ```
 
 ### `multipleChoiceTaskRepository`
 
 ``` swift
-var multipleChoiceTaskRepository: MultipleChoiseTaskRepository
+public var multipleChoiceTaskRepository: MultipleChoiseTaskRepository 
 ```
 
 ### `typingTaskRepository`
 
 ``` swift
-var typingTaskRepository: TypingTaskRepository
+public var typingTaskRepository: TypingTaskRepository 
 ```
 
 ### `taskSolutionRepository`
 
 ``` swift
-var taskSolutionRepository: TaskSolutionRepositoring
+public var taskSolutionRepository: TaskSolutionRepositoring 
 ```
 
 ### `taskDiscussionRepository`
 
 ``` swift
-var taskDiscussionRepository: TaskDiscussionRepositoring
+public var taskDiscussionRepository: TaskDiscussionRepositoring 
 ```
 
 ### `taskResultRepository`
 
 ``` swift
-var taskResultRepository: TaskResultRepositoring
+public var taskResultRepository: TaskResultRepositoring 
 ```
 
 ### `lectureNoteRepository`
 
 ``` swift
-var lectureNoteRepository: LectureNoteRepository
+public var lectureNoteRepository: LectureNoteRepository 
 ```
 
 ### `lectureNoteTakingRepository`
 
 ``` swift
-var lectureNoteTakingRepository: LectureNoteTakingSessionRepository
+public var lectureNoteTakingRepository: LectureNoteTakingSessionRepository 
 ```
 
 ### `lectureNoteRecapRepository`
 
 ``` swift
-var lectureNoteRecapRepository: LectureNoteRecapSessionRepository
+public var lectureNoteRecapRepository: LectureNoteRecapSessionRepository 
 ```
 
 ### `examRepository`
 
 ``` swift
-var examRepository: ExamRepository
+public var examRepository: ExamRepository 
 ```
 
 ### `examSessionRepository`
 
 ``` swift
-var examSessionRepository: ExamSessionRepository
+public var examSessionRepository: ExamSessionRepository 
 ```
 
 ### `resourceRepository`
 
 ``` swift
-var resourceRepository: ResourceRepository
+public var resourceRepository: ResourceRepository 
 ```
 
 ### `termRepository`
 
 ``` swift
-var termRepository: TermRepository
+public var termRepository: TermRepository 
 ```

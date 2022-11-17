@@ -1,7 +1,7 @@
 # TaskDiscussion.DatabaseRepository
 
 ``` swift
-public struct DatabaseRepository: TaskDiscussionRepositoring, DatabaseConnectableRepository
+public struct DatabaseRepository: TaskDiscussionRepositoring, DatabaseConnectableRepository 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct DatabaseRepository: TaskDiscussionRepositoring, DatabaseConnectabl
 ### `init(database:)`
 
 ``` swift
-public init(database: Database)
+public init(database: Database) 
 ```
 
 ## Properties
@@ -21,7 +21,7 @@ public init(database: Database)
 ### `database`
 
 ``` swift
-let database: Database
+public let database: Database
 ```
 
 ## Methods
@@ -29,41 +29,41 @@ let database: Database
 ### `getDiscussions(in:)`
 
 ``` swift
-public func getDiscussions(in taskID: Task.ID) throws -> EventLoopFuture<[TaskDiscussion]>
+public func getDiscussions(in taskID: Task.ID) throws -> EventLoopFuture<[TaskDiscussion]> 
 ```
 
 ### `getUserDiscussions(for:)`
 
 ``` swift
-public func getUserDiscussions(for user: User) throws -> EventLoopFuture<[TaskDiscussion]>
+public func getUserDiscussions(for user: User) throws -> EventLoopFuture<[TaskDiscussion]> 
 ```
 
 ### `setRecentlyVisited(for:)`
 
 ``` swift
-public func setRecentlyVisited(for user: User) throws -> EventLoopFuture<Bool>
+public func setRecentlyVisited(for user: User) throws -> EventLoopFuture<Bool> 
 ```
 
 ### `create(from:by:)`
 
 ``` swift
-public func create(from content: TaskDiscussion.Create.Data, by user: User?) throws -> EventLoopFuture<NoData>
+public func create(from content: TaskDiscussion.Create.Data, by user: User?) throws -> EventLoopFuture<NoData> 
 ```
 
 ### `updateModelWith(id:to:by:)`
 
 ``` swift
-public func updateModelWith(id: Int, to data: TaskDiscussion.Update.Data, by user: User) throws -> EventLoopFuture<NoData>
+public func updateModelWith(id: Int, to data: TaskDiscussion.Update.Data, by user: User) throws -> EventLoopFuture<NoData> 
 ```
 
 ### `respond(with:by:)`
 
 ``` swift
-public func respond(with response: TaskDiscussionResponse.Create.Data, by user: User) throws -> EventLoopFuture<Void>
+public func respond(with response: TaskDiscussionResponse.Create.Data, by user: User) throws -> EventLoopFuture<Void> 
 ```
 
 ### `responses(to:for:)`
 
 ``` swift
-public func responses(to discussionID: TaskDiscussion.ID, for user: User) throws -> EventLoopFuture<[TaskDiscussionResponse]>
+public func responses(to discussionID: TaskDiscussion.ID, for user: User) throws -> EventLoopFuture<[TaskDiscussionResponse]> 
 ```

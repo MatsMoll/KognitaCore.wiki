@@ -1,7 +1,7 @@
 # Topic.WithTaskCount
 
 ``` swift
-public struct WithTaskCount: Content
+public struct WithTaskCount: Content 
 ```
 
 ## Inheritance
@@ -13,25 +13,25 @@ public struct WithTaskCount: Content
 ### `topic`
 
 ``` swift
-let topic: Topic
+public let topic: Topic
 ```
 
 ### `typingTaskCount`
 
 ``` swift
-let typingTaskCount: Int
+public let typingTaskCount: Int
 ```
 
 ### `multipleChoiceTaskCount`
 
 ``` swift
-let multipleChoiceTaskCount: Int
+public let multipleChoiceTaskCount: Int
 ```
 
 ### `totalTaskCount`
 
 ``` swift
-var totalTaskCount: Int
+public var totalTaskCount: Int 
 ```
 
 ## Methods
@@ -39,5 +39,5 @@ var totalTaskCount: Int
 ### `userLevelZero()`
 
 ``` swift
-public func userLevelZero() -> UserLevel
+public func userLevelZero() -> UserLevel 
 ```

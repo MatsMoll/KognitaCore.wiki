@@ -2,11 +2,28 @@
 
   - [DatabaseMigrations](./DatabaseMigrations):
     A class adding the different database migrations needed to run the application
-  - [MetricsInstanceFactory](./MetricsInstanceFactory)
+  - [TaskAnswer](./TaskAnswer):
+    This is a model that works as a superclass to all submitted answers
+    This is also the type that sould be be referenced to in the database
+  - [TaskSessionResult](./TaskSessionResult):
+    A protocol for a task tha can be practiced on
+  - [User.ResetPassword.Token.DatabaseModel](./User_ResetPassword_Token_DatabaseModel)
+  - [User.VerifyEmail.Token.DatabaseModel](./User_VerifyEmail_Token_DatabaseModel)
+  - [User.ActiveSubject](./User_ActiveSubject)
+  - [TestableRepositories](./TestableRepositories)
   - [CleaningError](./CleaningError)
+  - [PracticeSession.DatabaseRepository.Errors](./PracticeSession_DatabaseRepository_Errors)
+  - [SubjectTest.DatabaseRepository.Errors](./SubjectTest_DatabaseRepository_Errors)
+  - [UpdateResultOutcom](./UpdateResultOutcom)
+  - [TaskExamSemester](./TaskExamSemester)
+  - [TaskDatabaseModel.ExamSemester](./TaskDatabaseModel_ExamSemester):
+    The semester a exam was taken
+  - [TestSessionRepositoringError](./TestSessionRepositoringError)
+  - [User.ResetPassword.Token.Create](./User_ResetPassword_Token_Create)
+  - [User.DatabaseRepository.Errors](./User_DatabaseRepository_Errors)
+  - [MetricsInstanceFactory](./MetricsInstanceFactory)
   - [PracticeSession.DatabaseRepository](./PracticeSession_DatabaseRepository):
     A database implementation a `PracticeSessionRepository`
-  - [PracticeSession.DatabaseRepository.Errors](./PracticeSession_DatabaseRepository_Errors)
   - [DatabaseRepositories](./DatabaseRepositories):
     A representation of different database repositories
     This will lazely init all the repositories in order to improve performance
@@ -16,18 +33,13 @@
   - [SubjectTest.UserStats](./SubjectTest_UserStats)
   - [SubjectTest.DatabaseRepository](./SubjectTest_DatabaseRepository):
     A database implementation of a `SubjectTestRepository`
-  - [SubjectTest.DatabaseRepository.Errors](./SubjectTest_DatabaseRepository_Errors)
   - [Subject.DatabaseRepository](./Subject_DatabaseRepository)
   - [SubjectCompendiumFilter](./SubjectCompendiumFilter)
   - [Subtopic.DatabaseRepository](./Subtopic_DatabaseRepository)
-  - [TaskAnswer](./TaskAnswer):
-    This is a model that works as a superclass to all submitted answers
-    This is also the type that sould be be referenced to in the database
   - [TopicResultContent](./TopicResultContent)
   - [TaskResultContent](./TaskResultContent)
   - [TaskResult.History](./TaskResult_History)
   - [UserResultOverview](./UserResultOverview)
-  - [UpdateResultOutcom](./UpdateResultOutcom)
   - [TaskResult.DatabaseRepository](./TaskResult_DatabaseRepository)
   - [SpaceRepetitionTask](./SpaceRepetitionTask)
   - [User.SubjectLevel](./User_SubjectLevel)
@@ -40,38 +52,26 @@
   - [TaskDiscussion.DatabaseRepository](./TaskDiscussion_DatabaseRepository)
   - [TypingTask.DatabaseRepository](./TypingTask_DatabaseRepository):
     A database implementation of a `TypingTaskRepository`
-  - [TaskExamSemester](./TaskExamSemester)
-  - [TaskDatabaseModel.ExamSemester](./TaskDatabaseModel_ExamSemester):
-    The semester a exam was taken
   - [TaskBetaFormat](./TaskBetaFormat)
   - [MultipleChoiceTask.Submit](./MultipleChoiceTask_Submit):
     The content needed to submit a answer to a `MultipleChoiseTask`
   - [MultipleChoiceTask.DatabaseRepository](./MultipleChoiceTask_DatabaseRepository):
     A database implementation of a `MultipleChoiceTaskRepository`
-  - [TaskSessionResult](./TaskSessionResult):
-    A protocol for a task tha can be practiced on
   - [TaskSessionResult.Representable](./TaskSessionResult_Representable)
   - [TaskCreators](./TaskCreators)
-  - [TestSessionRepositoringError](./TestSessionRepositoringError)
   - [TestSession.DatabaseRepository](./TestSession_DatabaseRepository)
   - [Topic.DatabaseRepository](./Topic_DatabaseRepository):
     A Database implementatino of a `TopicRepository`
   - [TimelyTopic](./TimelyTopic)
   - [Topic.WithTaskCount](./Topic_WithTaskCount)
-  - [User.ResetPassword.Token.DatabaseModel](./User_ResetPassword_Token_DatabaseModel)
-  - [User.ResetPassword.Token.Create](./User_ResetPassword_Token_Create)
   - [User.ResetPassword.Token.Create.Data](./User_ResetPassword_Token_Create_Data)
   - [User.ResetPassword.Data](./User_ResetPassword_Data)
   - [User.ResetPassword.Token.DatabaseRepository](./User_ResetPassword_Token_DatabaseRepository)
-  - [User.VerifyEmail.Token.DatabaseModel](./User_VerifyEmail_Token_DatabaseModel)
   - [BasicUserAuthenticator](./BasicUserAuthenticator)
   - [BearerUserAuthenticator](./BearerUserAuthenticator)
   - [SessionUserAuthenticator](./SessionUserAuthenticator)
-  - [User.ActiveSubject](./User_ActiveSubject)
   - [User.DatabaseRepository](./User_DatabaseRepository):
     A `UserRepository` that uses a database implementation
-  - [User.DatabaseRepository.Errors](./User_DatabaseRepository_Errors)
-  - [TestableRepositories](./TestableRepositories)
 
 # Protocols
 
@@ -128,4 +128,42 @@
 
 # Global Functions
 
-  - [config(app:​)](./config\(app:\))
+  - [config(app:​)](./config\(app_\))
+
+# Extensions
+
+  - [Application](./Application)
+  - [Comparable](./Comparable)
+  - [Date](./Date)
+  - [EventLoopFuture](./EventLoopFuture)
+  - [Exam](./Exam)
+  - [LectureNote.Create.Data](./LectureNote_Create_Data)
+  - [Model](./Model)
+  - [MultipleChoiceTask](./MultipleChoiceTask)
+  - [MultipleChoiceTask.Create.Data](./MultipleChoiceTask_Create_Data)
+  - [MultipleChoiceTaskChoice.Create.Data](./MultipleChoiceTaskChoice_Create_Data)
+  - [PracticeSession](./PracticeSession)
+  - [QueryBuilder](./QueryBuilder)
+  - [Request](./Request)
+  - [SQLSelectBuilder](./SQLSelectBuilder)
+  - [Sequence](./Sequence)
+  - [Strideable](./Strideable)
+  - [String](./String)
+  - [Subject](./Subject)
+  - [SubjectTest](./SubjectTest)
+  - [Subtopic](./Subtopic)
+  - [TaskDiscussion](./TaskDiscussion)
+  - [TaskDiscussion.Create](./TaskDiscussion_Create)
+  - [TaskDiscussionResponse](./TaskDiscussionResponse)
+  - [TaskResult](./TaskResult)
+  - [TaskSolution](./TaskSolution)
+  - [TestSession](./TestSession)
+  - [Topic](./Topic)
+  - [TypingTask](./TypingTask)
+  - [TypingTask.Create.Data](./TypingTask_Create_Data)
+  - [User](./User)
+  - [User.Create.Data](./User_Create_Data)
+  - [User.ResetPassword](./User_ResetPassword)
+  - [User.ResetPassword.Token](./User_ResetPassword_Token)
+  - [User.VerifyEmail.Token](./User_VerifyEmail_Token)
+  - [User.VerifyEmail.Token.DatabaseModel](./User_VerifyEmail_Token_DatabaseModel)

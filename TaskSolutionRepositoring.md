@@ -1,7 +1,7 @@
 # TaskSolutionRepositoring
 
 ``` swift
-public protocol TaskSolutionRepositoring: DeleteModelRepository
+public protocol TaskSolutionRepositoring: DeleteModelRepository 
 ```
 
 ## Inheritance

@@ -1,7 +1,7 @@
 # User.ResetPassword.Token.DatabaseRepository
 
 ``` swift
-public struct DatabaseRepository: DatabaseConnectableRepository
+public struct DatabaseRepository: DatabaseConnectableRepository 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct DatabaseRepository: DatabaseConnectableRepository
 ### `database`
 
 ``` swift
-let database: Database
+public let database: Database
 ```

@@ -1,7 +1,7 @@
 # UpdateResultOutcom
 
 ``` swift
-public enum UpdateResultOutcom
+public enum UpdateResultOutcom 
 ```
 
 ## Enumeration Cases

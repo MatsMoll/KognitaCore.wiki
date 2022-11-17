@@ -1,7 +1,7 @@
 # TimelyTopic
 
 ``` swift
-public struct TimelyTopic: Codable
+public struct TimelyTopic: Codable 
 ```
 
 ## Inheritance
@@ -13,23 +13,23 @@ public struct TimelyTopic: Codable
 ### `subjectName`
 
 ``` swift
-let subjectName: String
+public let subjectName: String
 ```
 
 ### `topicName`
 
 ``` swift
-let topicName: String
+public let topicName: String
 ```
 
 ### `topicID`
 
 ``` swift
-let topicID: Int
+public let topicID: Int
 ```
 
 ### `numberOfTasks`
 
 ``` swift
-let numberOfTasks: Int
+public let numberOfTasks: Int
 ```

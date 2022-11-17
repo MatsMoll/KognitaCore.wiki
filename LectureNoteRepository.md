@@ -1,7 +1,7 @@
 # LectureNoteRepository
 
 ``` swift
-public protocol LectureNoteRepository
+public protocol LectureNoteRepository 
 ```
 
 ## Requirements

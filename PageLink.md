@@ -1,7 +1,7 @@
 # PageLink
 
 ``` swift
-public struct PageLink
+public struct PageLink 
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public struct PageLink
 ### `init(title:url:)`
 
 ``` swift
-public init(title: String, url: String)
+public init(title: String, url: String) 
 ```
 
 ## Properties
@@ -17,11 +17,11 @@ public init(title: String, url: String)
 ### `title`
 
 ``` swift
-let title: String
+public let title: String
 ```
 
 ### `url`
 
 ``` swift
-let url: String
+public let url: String
 ```

@@ -1,7 +1,7 @@
 # User.DatabaseRepository.Errors
 
 ``` swift
-public enum Errors
+public enum Errors: LocalizedError 
 ```
 
 ## Inheritance
@@ -63,5 +63,5 @@ case invalidEmail
 ### `errorDescription`
 
 ``` swift
-var errorDescription: String?
+public var errorDescription: String? 
 ```

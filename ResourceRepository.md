@@ -1,10 +1,16 @@
 # ResourceRepository
 
 ``` swift
-public protocol ResourceRepository
+public protocol ResourceRepository 
 ```
 
 ## Requirements
+
+### create(resource:​by:​)
+
+``` swift
+func create(resource: Resource.Create, by userID: User.ID) -> EventLoopFuture<Resource.ID>
+```
 
 ### create(video:​by:​)
 

@@ -1,7 +1,7 @@
 # TaskCreators
 
 ``` swift
-public struct TaskCreators: Content
+public struct TaskCreators: Content 
 ```
 
 ## Inheritance
@@ -13,17 +13,17 @@ public struct TaskCreators: Content
 ### `userID`
 
 ``` swift
-let userID: User.ID
+public let userID: User.ID
 ```
 
 ### `username`
 
 ``` swift
-let username: String
+public let username: String
 ```
 
 ### `taskCount`
 
 ``` swift
-let taskCount: Int
+public let taskCount: Int
 ```

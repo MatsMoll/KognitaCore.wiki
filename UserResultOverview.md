@@ -1,7 +1,7 @@
 # UserResultOverview
 
 ``` swift
-public struct UserResultOverview: Content
+public struct UserResultOverview: Content 
 ```
 
 ## Inheritance

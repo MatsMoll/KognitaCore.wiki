@@ -3,7 +3,7 @@
 The content needed to submit a answer to a `MultipleChoiseTask`
 
 ``` swift
-public struct Submit: Content, TaskSubmitable
+public struct Submit: Content, TaskSubmitable 
 ```
 
 ## Inheritance
@@ -17,7 +17,7 @@ public struct Submit: Content, TaskSubmitable
 The time used to answer the question
 
 ``` swift
-let timeUsed: TimeInterval?
+public let timeUsed: TimeInterval?
 ```
 
 ### `choises`
@@ -25,11 +25,11 @@ let timeUsed: TimeInterval?
 The choise id's
 
 ``` swift
-let choises: [MultipleChoiceTaskChoice.ID]
+public let choises: [MultipleChoiceTaskChoice.ID]
 ```
 
 ### `taskIndex`
 
 ``` swift
-var taskIndex: Int
+public internal(set) var taskIndex: Int
 ```

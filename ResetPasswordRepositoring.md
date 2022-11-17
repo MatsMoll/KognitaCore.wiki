@@ -1,7 +1,7 @@
 # ResetPasswordRepositoring
 
 ``` swift
-public protocol ResetPasswordRepositoring
+public protocol ResetPasswordRepositoring 
 ```
 
 ## Requirements

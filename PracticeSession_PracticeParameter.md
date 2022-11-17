@@ -1,7 +1,7 @@
 # PracticeSession.PracticeParameter
 
 ``` swift
-public struct PracticeParameter: Content, PracticeSessionRepresentable
+public struct PracticeParameter: Content, PracticeSessionRepresentable 
 ```
 
 ## Inheritance
@@ -27,31 +27,31 @@ public typealias ResolvedParameter = EventLoopFuture<PracticeParameter>
 ### `id`
 
 ``` swift
-var id: Int?
+public var id: Int? 
 ```
 
 ### `userID`
 
 ``` swift
-var userID: User.ID
+public var userID: User.ID 
 ```
 
 ### `createdAt`
 
 ``` swift
-var createdAt: Date?
+public var createdAt: Date? 
 ```
 
 ### `endedAt`
 
 ``` swift
-var endedAt: Date?
+public var endedAt: Date? 
 ```
 
 ### `numberOfTaskGoal`
 
 ``` swift
-var numberOfTaskGoal: Int
+public var numberOfTaskGoal: Int 
 ```
 
 ## Methods
@@ -59,29 +59,29 @@ var numberOfTaskGoal: Int
 ### `requireID()`
 
 ``` swift
-public func requireID() throws -> Int
+public func requireID() throws -> Int 
 ```
 
 ### `content()`
 
 ``` swift
-public func content() -> PracticeSession
+public func content() -> PracticeSession 
 ```
 
 ### `resolveWith(_:database:)`
 
 ``` swift
-public static func resolveWith(_ id: Int, database: Database) -> EventLoopFuture<PracticeSessionRepresentable>
+public static func resolveWith(_ id: Int, database: Database) -> EventLoopFuture<PracticeSessionRepresentable> 
 ```
 
 ### `end(on:)`
 
 ``` swift
-public func end(on database: Database) -> EventLoopFuture<PracticeSessionRepresentable>
+public func end(on database: Database) -> EventLoopFuture<PracticeSessionRepresentable> 
 ```
 
 ### `extendSession(with:on:)`
 
 ``` swift
-public func extendSession(with numberOfTasks: Int, on database: Database) -> EventLoopFuture<PracticeSessionRepresentable>
+public func extendSession(with numberOfTasks: Int, on database: Database) -> EventLoopFuture<PracticeSessionRepresentable> 
 ```

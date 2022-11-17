@@ -1,7 +1,7 @@
 # Subtopic.DatabaseRepository
 
 ``` swift
-public struct DatabaseRepository: SubtopicRepositoring, DatabaseConnectableRepository
+public struct DatabaseRepository: SubtopicRepositoring, DatabaseConnectableRepository 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct DatabaseRepository: SubtopicRepositoring, DatabaseConnectableRepos
 ### `init(database:userRepository:)`
 
 ``` swift
-public init(database: Database, userRepository: UserRepository)
+public init(database: Database, userRepository: UserRepository) 
 ```
 
 ## Properties
@@ -21,7 +21,7 @@ public init(database: Database, userRepository: UserRepository)
 ### `database`
 
 ``` swift
-let database: Database
+public let database: Database
 ```
 
 ## Methods
@@ -29,41 +29,41 @@ let database: Database
 ### `create(from:by:)`
 
 ``` swift
-public func create(from content: Subtopic.Create.Data, by user: User?) throws -> EventLoopFuture<Subtopic>
+public func create(from content: Subtopic.Create.Data, by user: User?) throws -> EventLoopFuture<Subtopic> 
 ```
 
 ### `updateModelWith(id:to:by:)`
 
 ``` swift
-public func updateModelWith(id: Int, to data: Subtopic.Update.Data, by user: User) throws -> EventLoopFuture<Subtopic>
+public func updateModelWith(id: Int, to data: Subtopic.Update.Data, by user: User) throws -> EventLoopFuture<Subtopic> 
 ```
 
 ### `deleteModelWith(id:by:)`
 
 ``` swift
-public func deleteModelWith(id: Int, by user: User?) throws -> EventLoopFuture<Void>
+public func deleteModelWith(id: Int, by user: User?) throws -> EventLoopFuture<Void> 
 ```
 
 ### `find(_:)`
 
 ``` swift
-public func find(_ id: Subtopic.ID) -> EventLoopFuture<Subtopic?>
+public func find(_ id: Subtopic.ID) -> EventLoopFuture<Subtopic?> 
 ```
 
 ### `find(_:or:)`
 
 ``` swift
-public func find(_ id: Int, or error: Error) -> EventLoopFuture<Subtopic>
+public func find(_ id: Int, or error: Error) -> EventLoopFuture<Subtopic> 
 ```
 
 ### `getSubtopics(in:)`
 
 ``` swift
-public func getSubtopics(in topic: Topic) throws -> EventLoopFuture<[Subtopic]>
+public func getSubtopics(in topic: Topic) throws -> EventLoopFuture<[Subtopic]> 
 ```
 
 ### `subtopics(with:)`
 
 ``` swift
-public func subtopics(with topicID: Topic.ID) -> EventLoopFuture<[Subtopic]>
+public func subtopics(with topicID: Topic.ID) -> EventLoopFuture<[Subtopic]> 
 ```

@@ -1,7 +1,7 @@
 # TaskBetaFormat
 
 ``` swift
-public struct TaskBetaFormat: Content
+public struct TaskBetaFormat: Content 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public struct TaskBetaFormat: Content
 Some html that contains extra information about the task if needed
 
 ``` swift
-var description: String?
+public var description: String?
 ```
 
 ### `question`
@@ -23,7 +23,7 @@ var description: String?
 The question needed to answer the task
 
 ``` swift
-var question: String
+public var question: String
 ```
 
 ### `solution`
@@ -31,7 +31,7 @@ var question: String
 A soulution to the task (May be changed to support multiple solutions)
 
 ``` swift
-var solution: String?
+public var solution: String?
 ```
 
 ### `examPaperSemester`
@@ -39,7 +39,7 @@ var solution: String?
 The semester of the exam
 
 ``` swift
-var examPaperSemester: TaskExamSemester?
+public var examPaperSemester: TaskExamSemester?
 ```
 
 ### `examPaperYear`
@@ -47,7 +47,7 @@ var examPaperSemester: TaskExamSemester?
 The year of the exam
 
 ``` swift
-var examPaperYear: Int?
+public var examPaperYear: Int?
 ```
 
 ### `editedTaskID`
@@ -55,5 +55,5 @@ var examPaperYear: Int?
 The id of the new edited task if there exists one
 
 ``` swift
-var editedTaskID: Task.ID?
+public var editedTaskID: Task.ID?
 ```

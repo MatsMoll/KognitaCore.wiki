@@ -1,7 +1,7 @@
 # VerifyEmailSendable
 
 ``` swift
-public protocol VerifyEmailSendable
+public protocol VerifyEmailSendable 
 ```
 
 ## Requirements

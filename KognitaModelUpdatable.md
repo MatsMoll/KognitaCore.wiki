@@ -1,7 +1,7 @@
 # KognitaModelUpdatable
 
 ``` swift
-public protocol KognitaModelUpdatable: KognitaCRUDModel
+public protocol KognitaModelUpdatable: KognitaCRUDModel 
 ```
 
 ## Inheritance
@@ -9,6 +9,12 @@ public protocol KognitaModelUpdatable: KognitaCRUDModel
 [`KognitaCRUDModel`](./KognitaCRUDModel)
 
 ## Requirements
+
+### EditData
+
+``` swift
+associatedtype EditData
+```
 
 ### updateValues(with:​)
 

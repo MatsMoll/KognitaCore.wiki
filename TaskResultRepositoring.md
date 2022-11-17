@@ -3,7 +3,7 @@
 The functionality needed to handle task results
 
 ``` swift
-public protocol TaskResultRepositoring
+public protocol TaskResultRepositoring 
 ```
 
 ## Requirements
@@ -176,3 +176,11 @@ func completionInExamWith(ids: [Exam.ID], userID: User.ID) -> EventLoopFuture<[E
 
   - ids: The ids of the exam to fetch
   - userID: The user to fetch the results for
+
+### numberOfCompletedTasks()
+
+The total number of tasks completed by all users
+
+``` swift
+func numberOfCompletedTasks() -> EventLoopFuture<Int>
+```

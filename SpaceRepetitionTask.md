@@ -1,7 +1,7 @@
 # SpaceRepetitionTask
 
 ``` swift
-public struct SpaceRepetitionTask: Codable
+public struct SpaceRepetitionTask: Codable 
 ```
 
 ## Inheritance

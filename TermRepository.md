@@ -1,7 +1,7 @@
 # TermRepository
 
 ``` swift
-public protocol TermRepository
+public protocol TermRepository 
 ```
 
 ## Requirements

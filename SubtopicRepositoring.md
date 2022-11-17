@@ -1,7 +1,7 @@
 # SubtopicRepositoring
 
 ``` swift
-public protocol SubtopicRepositoring: DeleteModelRepository
+public protocol SubtopicRepositoring: DeleteModelRepository 
 ```
 
 ## Inheritance

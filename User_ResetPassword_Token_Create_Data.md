@@ -1,7 +1,7 @@
 # User.ResetPassword.Token.Create.Data
 
 ``` swift
-public struct Data
+public struct Data 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Data
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```

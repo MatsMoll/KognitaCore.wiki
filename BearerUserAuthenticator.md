@@ -1,7 +1,7 @@
 # BearerUserAuthenticator
 
 ``` swift
-public struct BearerUserAuthenticator: BearerAuthenticator
+public struct BearerUserAuthenticator: BearerAuthenticator 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct BearerUserAuthenticator: BearerAuthenticator
 ### `authenticate(bearer:for:)`
 
 ``` swift
-public func authenticate(bearer: BearerAuthorization, for request: Request) -> EventLoopFuture<Void>
+public func authenticate(bearer: BearerAuthorization, for request: Request) -> EventLoopFuture<Void> 
 ```

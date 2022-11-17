@@ -1,7 +1,7 @@
 # User.ResetPassword.Token.DatabaseModel
 
 ``` swift
-public final class DatabaseModel: KognitaPersistenceModel, SoftDeleatableModel
+public final class DatabaseModel: KognitaPersistenceModel, SoftDeleatableModel 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public final class DatabaseModel: KognitaPersistenceModel, SoftDeleatableModel
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,13 +21,14 @@ public init()
 ### `tableName`
 
 ``` swift
-var tableName: String = "User.ResetPassword.Token"
+public static var tableName: String = "User.ResetPassword.Token"
 ```
 
 ### `id`
 
 ``` swift
-var id: Int?
+@DBID(custom: "id")
+        public var id: Int?
 ```
 
 ### `deletedAt`
@@ -35,17 +36,20 @@ var id: Int?
 The date the token expires
 
 ``` swift
-var deletedAt: Date?
+@Timestamp(key: "deletedAt", on: .delete)
+        public var deletedAt: Date?
 ```
 
 ### `createdAt`
 
 ``` swift
-var createdAt: Date?
+@Timestamp(key: "createdAt", on: .create)
+        public var createdAt: Date?
 ```
 
 ### `updatedAt`
 
 ``` swift
-var updatedAt: Date?
+@Timestamp(key: "updatedAt", on: .update)
+        public var updatedAt: Date?
 ```

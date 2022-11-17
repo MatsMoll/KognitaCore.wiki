@@ -3,7 +3,7 @@
 The functionality needed for to controll the subject functionality
 
 ``` swift
-public protocol SubjectRepositoring: DeleteModelRepository
+public protocol SubjectRepositoring: DeleteModelRepository 
 ```
 
 ## Inheritance

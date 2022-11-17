@@ -4,7 +4,7 @@ This is a model that works as a superclass to all submitted answers
 This is also the type that sould be be referenced to in the database
 
 ``` swift
-public final class TaskAnswer: KognitaPersistenceModel
+public final class TaskAnswer: KognitaPersistenceModel 
 ```
 
 ## Inheritance
@@ -16,7 +16,7 @@ public final class TaskAnswer: KognitaPersistenceModel
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -24,23 +24,26 @@ public init()
 ### `tableName`
 
 ``` swift
-var tableName: String = "TaskAnswer"
+public static var tableName: String = "TaskAnswer"
 ```
 
 ### `createdAt`
 
 ``` swift
-var createdAt: Date?
+@Timestamp(key: "createdAt", on: .create)
+    public var createdAt: Date?
 ```
 
 ### `updatedAt`
 
 ``` swift
-var updatedAt: Date?
+@Timestamp(key: "updatedAt", on: .update)
+    public var updatedAt: Date?
 ```
 
 ### `id`
 
 ``` swift
-var id: Int?
+@DBID(custom: "id")
+    public var id: Int?
 ```

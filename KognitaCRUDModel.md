@@ -1,7 +1,7 @@
 # KognitaCRUDModel
 
 ``` swift
-public protocol KognitaCRUDModel: KognitaPersistenceModel
+public protocol KognitaCRUDModel: KognitaPersistenceModel 
 ```
 
 ## Inheritance

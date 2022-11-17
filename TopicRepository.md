@@ -3,7 +3,7 @@
 The functionality needed for a repository that handels `Topic`'s
 
 ``` swift
-public protocol TopicRepository: DeleteModelRepository
+public protocol TopicRepository: DeleteModelRepository 
 ```
 
 ## Inheritance

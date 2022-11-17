@@ -1,7 +1,7 @@
 # TaskResult.History
 
 ``` swift
-public struct History: Content
+public struct History: Content 
 ```
 
 ## Inheritance
@@ -13,17 +13,17 @@ public struct History: Content
 ### `numberOfTasksCompleted`
 
 ``` swift
-let numberOfTasksCompleted: Int
+public let numberOfTasksCompleted: Int
 ```
 
 ### `year`
 
 ``` swift
-let year: Double
+public let year: Double
 ```
 
 ### `week`
 
 ``` swift
-let week: Double
+public let week: Double
 ```

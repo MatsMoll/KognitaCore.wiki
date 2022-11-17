@@ -1,7 +1,7 @@
 # SubjectCompendiumFilter
 
 ``` swift
-public struct SubjectCompendiumFilter: Codable
+public struct SubjectCompendiumFilter: Codable 
 ```
 
 ## Inheritance

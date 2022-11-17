@@ -1,7 +1,7 @@
 # UserRepresentable
 
 ``` swift
-public protocol UserRepresentable
+public protocol UserRepresentable 
 ```
 
 ## Requirements
@@ -9,29 +9,29 @@ public protocol UserRepresentable
 ### email
 
 ``` swift
-var email: String
+var email: String 
 ```
 
 ### username
 
 ``` swift
-var username: String
+var username: String 
 ```
 
 ### usedPassword
 
 ``` swift
-var usedPassword: String?
+var usedPassword: String? 
 ```
 
 ### isEmailVerified
 
 ``` swift
-var isEmailVerified: Bool
+var isEmailVerified: Bool 
 ```
 
 ### pictureUrl
 
 ``` swift
-var pictureUrl: String?
+var pictureUrl: String? 
 ```

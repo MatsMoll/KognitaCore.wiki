@@ -1,7 +1,7 @@
 # User.ActiveSubject
 
 ``` swift
-public final class ActiveSubject: KognitaPersistenceModel
+public final class ActiveSubject: KognitaPersistenceModel 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public final class ActiveSubject: KognitaPersistenceModel
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,35 +21,39 @@ public init()
 ### `tableName`
 
 ``` swift
-var tableName: String = "User.ActiveSubject"
+public static var tableName: String = "User.ActiveSubject"
 ```
 
 ### `createdAt`
 
 ``` swift
-var createdAt: Date?
+@Timestamp(key: "createdAt", on: .create)
+        public var createdAt: Date?
 ```
 
 ### `updatedAt`
 
 ``` swift
-var updatedAt: Date?
+@Timestamp(key: "updatedAt", on: .update)
+        public var updatedAt: Date?
 ```
 
 ### `id`
 
 ``` swift
-var id: Int?
+@DBID(custom: "id")
+        public var id: Int?
 ```
 
 ### `subjectID`
 
 ``` swift
-var subjectID: Subject.ID
+public var subjectID: Subject.ID 
 ```
 
 ### `canPractice`
 
 ``` swift
-var canPractice: Bool
+@Field(key: "canPractice")
+        public var canPractice: Bool
 ```

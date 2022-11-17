@@ -1,7 +1,7 @@
 # TaskExamSemester
 
 ``` swift
-public enum TaskExamSemester
+public enum TaskExamSemester: String, Codable 
 ```
 
 ## Inheritance
@@ -27,5 +27,5 @@ case spring
 ### `norwegianDescription`
 
 ``` swift
-var norwegianDescription: String
+public var norwegianDescription: String 
 ```

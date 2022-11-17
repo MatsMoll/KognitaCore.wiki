@@ -1,7 +1,7 @@
 # User.SubjectLevel
 
 ``` swift
-public struct SubjectLevel: Codable
+public struct SubjectLevel: Codable 
 ```
 
 ## Inheritance
@@ -13,29 +13,29 @@ public struct SubjectLevel: Codable
 ### `subjectID`
 
 ``` swift
-let subjectID: Subject.ID
+public let subjectID: Subject.ID
 ```
 
 ### `correctScore`
 
 ``` swift
-let correctScore: Double
+public let correctScore: Double
 ```
 
 ### `maxScore`
 
 ``` swift
-let maxScore: Double
+public let maxScore: Double
 ```
 
 ### `correctScoreInteger`
 
 ``` swift
-var correctScoreInteger: Int
+public var correctScoreInteger: Int 
 ```
 
 ### `correctProsentage`
 
 ``` swift
-var correctProsentage: Double
+public var correctProsentage: Double 
 ```

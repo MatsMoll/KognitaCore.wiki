@@ -1,7 +1,7 @@
 # SubjectTest.TestTask
 
 ``` swift
-public struct TestTask: Content
+public struct TestTask: Content 
 ```
 
 ## Inheritance
@@ -13,11 +13,11 @@ public struct TestTask: Content
 ### `testTaskID`
 
 ``` swift
-let testTaskID: Int
+public let testTaskID: Int
 ```
 
 ### `isCurrent`
 
 ``` swift
-let isCurrent: Bool
+public let isCurrent: Bool
 ```

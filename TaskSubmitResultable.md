@@ -1,7 +1,7 @@
 # TaskSubmitResultable
 
 ``` swift
-public protocol TaskSubmitResultable
+public protocol TaskSubmitResultable 
 ```
 
 ## Requirements
@@ -9,5 +9,5 @@ public protocol TaskSubmitResultable
 ### score
 
 ``` swift
-var score: Double
+var score: Double 
 ```

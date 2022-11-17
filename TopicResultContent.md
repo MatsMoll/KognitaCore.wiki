@@ -1,7 +1,7 @@
 # TopicResultContent
 
 ``` swift
-public struct TopicResultContent: Content
+public struct TopicResultContent: Content 
 ```
 
 ## Inheritance
@@ -13,29 +13,29 @@ public struct TopicResultContent: Content
 ### `results`
 
 ``` swift
-let results: [TaskResult]
+public let results: [TaskResult]
 ```
 
 ### `topic`
 
 ``` swift
-let topic: Topic
+public let topic: Topic
 ```
 
 ### `subject`
 
 ``` swift
-let subject: Subject
+public let subject: Subject
 ```
 
 ### `revisitDate`
 
 ``` swift
-let revisitDate: Date
+public let revisitDate: Date
 ```
 
 ### `daysUntilRevisit`
 
 ``` swift
-var daysUntilRevisit: Int
+public var daysUntilRevisit: Int
 ```

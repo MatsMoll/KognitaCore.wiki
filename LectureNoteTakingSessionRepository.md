@@ -1,7 +1,7 @@
 # LectureNoteTakingSessionRepository
 
 ``` swift
-public protocol LectureNoteTakingSessionRepository
+public protocol LectureNoteTakingSessionRepository 
 ```
 
 ## Requirements

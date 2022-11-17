@@ -1,7 +1,7 @@
 # TaskDiscussionRepositoring
 
 ``` swift
-public protocol TaskDiscussionRepositoring
+public protocol TaskDiscussionRepositoring 
 ```
 
 ## Requirements

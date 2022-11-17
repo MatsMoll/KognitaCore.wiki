@@ -1,19 +1,19 @@
 # TaskSessionAnswer.DatabaseRepository
 
 ``` swift
-public struct DatabaseRepository: TaskSessionAnswerRepository, DatabaseConnectableRepository
+public struct DatabaseRepository: TaskSessionAnswerRepository, DatabaseConnectableRepository 
 ```
 
 ## Inheritance
 
-[`DatabaseConnectableRepository`](./DatabaseConnectableRepository), `TaskSessionAnswerRepository`
+[`DatabaseConnectableRepository`](./DatabaseConnectableRepository), [`TaskSessionAnswerRepository`](./TaskSessionAnswerRepository)
 
 ## Properties
 
 ### `database`
 
 ``` swift
-let database: Database
+public let database: Database
 ```
 
 ## Methods
@@ -21,11 +21,11 @@ let database: Database
 ### `multipleChoiseAnswers(in:taskID:choices:)`
 
 ``` swift
-public func multipleChoiseAnswers(in sessionID: Sessions.ID, taskID: Task.ID, choices: [MultipleChoiceTaskChoice]) -> EventLoopFuture<[MultipleChoiceTaskChoice.Answered]>
+public func multipleChoiseAnswers(in sessionID: Sessions.ID, taskID: Task.ID, choices: [MultipleChoiceTaskChoice]) -> EventLoopFuture<[MultipleChoiceTaskChoice.Answered]> 
 ```
 
 ### `typingTaskAnswer(in:taskID:)`
 
 ``` swift
-public func typingTaskAnswer(in sessionID: Sessions.ID, taskID: Task.ID) -> EventLoopFuture<TypingTask.Answer?>
+public func typingTaskAnswer(in sessionID: Sessions.ID, taskID: Task.ID) -> EventLoopFuture<TypingTask.Answer?> 
 ```

@@ -1,7 +1,7 @@
 # TaskSubmitable
 
 ``` swift
-public protocol TaskSubmitable
+public protocol TaskSubmitable 
 ```
 
 ## Requirements
@@ -9,5 +9,5 @@ public protocol TaskSubmitable
 ### timeUsed
 
 ``` swift
-var timeUsed: TimeInterval?
+var timeUsed: TimeInterval? 
 ```

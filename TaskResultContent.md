@@ -1,7 +1,7 @@
 # TaskResultContent
 
 ``` swift
-public struct TaskResultContent: Content
+public struct TaskResultContent: Content 
 ```
 
 ## Inheritance
@@ -13,19 +13,19 @@ public struct TaskResultContent: Content
 ### `result`
 
 ``` swift
-let result: TaskResult
+public let result: TaskResult
 ```
 
 ### `daysUntilRevisit`
 
 ``` swift
-let daysUntilRevisit: Int?
+public let daysUntilRevisit: Int?
 ```
 
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```
 
 ### `revisitColorClass`
@@ -33,11 +33,11 @@ var description: String
 The bootstrap color class to use based on the `daysUntilRevisit` variable
 
 ``` swift
-var revisitColorClass: String
+public var revisitColorClass: String 
 ```
 
 ### `sessionId`
 
 ``` swift
-var sessionId: PracticeSession.ID?
+public var sessionId: PracticeSession.ID? 
 ```

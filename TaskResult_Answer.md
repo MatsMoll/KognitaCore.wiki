@@ -1,7 +1,7 @@
 # TaskResult.Answer
 
 ``` swift
-public struct Answer: Codable, Hashable
+public struct Answer: Codable, Hashable 
 ```
 
 ## Inheritance
@@ -10,14 +10,16 @@ public struct Answer: Codable, Hashable
 
 ## Methods
 
-### `==(lhs:rhs:)`
-
-``` swift
-public static func ==(lhs: Answer, rhs: Answer) -> Bool
-```
-
 ### `hash(into:)`
 
 ``` swift
-public func hash(into hasher: inout Hasher)
+public func hash(into hasher: inout Hasher) 
+```
+
+## Operators
+
+### `==`
+
+``` swift
+public static func == (lhs: Answer, rhs: Answer) -> Bool 
 ```

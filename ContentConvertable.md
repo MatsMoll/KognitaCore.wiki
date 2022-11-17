@@ -1,10 +1,16 @@
 # ContentConvertable
 
 ``` swift
-public protocol ContentConvertable
+public protocol ContentConvertable 
 ```
 
 ## Requirements
+
+### ResponseModel
+
+``` swift
+associatedtype ResponseModel
+```
 
 ### content()
 

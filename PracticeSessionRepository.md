@@ -3,7 +3,7 @@
 The functionality needed for a practice session repository
 
 ``` swift
-public protocol PracticeSessionRepository
+public protocol PracticeSessionRepository 
 ```
 
 ## Requirements

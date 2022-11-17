@@ -1,7 +1,7 @@
 # TaskPeerWise
 
 ``` swift
-public struct TaskPeerWise: Codable
+public struct TaskPeerWise: Codable 
 ```
 
 ## Inheritance
@@ -13,23 +13,23 @@ public struct TaskPeerWise: Codable
 ### `topicName`
 
 ``` swift
-let topicName: String
+public let topicName: String
 ```
 
 ### `question`
 
 ``` swift
-let question: String
+public let question: String
 ```
 
 ### `solution`
 
 ``` swift
-let solution: String
+public let solution: String
 ```
 
 ### `choises`
 
 ``` swift
-let choises: [MultipleChoiceTaskChoice.Create.Data]
+public let choises: [MultipleChoiceTaskChoice.Create.Data]
 ```

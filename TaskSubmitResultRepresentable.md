@@ -1,7 +1,7 @@
 # TaskSubmitResultRepresentable
 
 ``` swift
-public protocol TaskSubmitResultRepresentable: TaskSubmitResultable, TaskSubmitable
+public protocol TaskSubmitResultRepresentable: TaskSubmitResultable, TaskSubmitable 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public protocol TaskSubmitResultRepresentable: TaskSubmitResultable, TaskSubmita
 ### taskID
 
 ``` swift
-var taskID: Task.ID
+var taskID: Task.ID 
 ```

@@ -1,7 +1,7 @@
 # TaskContent
 
 ``` swift
-public struct TaskContent
+public struct TaskContent 
 ```
 
 ## Properties
@@ -9,19 +9,19 @@ public struct TaskContent
 ### `topic`
 
 ``` swift
-let topic: Topic
+public let topic: Topic
 ```
 
 ### `subject`
 
 ``` swift
-let subject: Subject
+public let subject: Subject
 ```
 
 ### `creator`
 
 ``` swift
-let creator: User?
+public let creator: User?
 ```
 
 ### `taskTypePath`
@@ -29,5 +29,5 @@ let creator: User?
 The path of the task
 
 ``` swift
-let taskTypePath: String
+public let taskTypePath: String
 ```

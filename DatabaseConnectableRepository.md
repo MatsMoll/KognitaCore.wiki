@@ -3,7 +3,7 @@
 A repository connectiong to a database
 
 ``` swift
-public protocol DatabaseConnectableRepository
+public protocol DatabaseConnectableRepository 
 ```
 
 ## Requirements
@@ -13,5 +13,5 @@ public protocol DatabaseConnectableRepository
 The database to connect to
 
 ``` swift
-var database: Database
+var database: Database 
 ```

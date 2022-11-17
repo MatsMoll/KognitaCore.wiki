@@ -3,7 +3,7 @@
 A protocol defining all the different repositories needed to run the service
 
 ``` swift
-public protocol RepositoriesRepresentable
+public protocol RepositoriesRepresentable 
 ```
 
 ## Requirements
@@ -13,7 +13,7 @@ public protocol RepositoriesRepresentable
 A topic repository
 
 ``` swift
-var topicRepository: TopicRepository
+var topicRepository: TopicRepository 
 ```
 
 ### subjectRepository
@@ -21,7 +21,7 @@ var topicRepository: TopicRepository
 A subject repository
 
 ``` swift
-var subjectRepository: SubjectRepositoring
+var subjectRepository: SubjectRepositoring 
 ```
 
 ### subjectTestRepository
@@ -29,7 +29,7 @@ var subjectRepository: SubjectRepositoring
 A repository handeling subject tests
 
 ``` swift
-var subjectTestRepository: SubjectTestRepositoring
+var subjectTestRepository: SubjectTestRepositoring 
 ```
 
 ### userRepository
@@ -37,7 +37,7 @@ var subjectTestRepository: SubjectTestRepositoring
 A repository handeling users
 
 ``` swift
-var userRepository: UserRepository
+var userRepository: UserRepository 
 ```
 
 ### subtopicRepository
@@ -45,7 +45,7 @@ var userRepository: UserRepository
 A repository handeling subtopics
 
 ``` swift
-var subtopicRepository: SubtopicRepositoring
+var subtopicRepository: SubtopicRepositoring 
 ```
 
 ### testSessionRepository
@@ -53,7 +53,7 @@ var subtopicRepository: SubtopicRepositoring
 A repository handeling test sessions
 
 ``` swift
-var testSessionRepository: TestSessionRepositoring
+var testSessionRepository: TestSessionRepositoring 
 ```
 
 ### practiceSessionRepository
@@ -61,7 +61,7 @@ var testSessionRepository: TestSessionRepositoring
 A repository handeling practice session
 
 ``` swift
-var practiceSessionRepository: PracticeSessionRepository
+var practiceSessionRepository: PracticeSessionRepository 
 ```
 
 ### multipleChoiceTaskRepository
@@ -69,7 +69,7 @@ var practiceSessionRepository: PracticeSessionRepository
 A repository handleing mutliple choice tasks
 
 ``` swift
-var multipleChoiceTaskRepository: MultipleChoiseTaskRepository
+var multipleChoiceTaskRepository: MultipleChoiseTaskRepository 
 ```
 
 ### typingTaskRepository
@@ -77,7 +77,7 @@ var multipleChoiceTaskRepository: MultipleChoiseTaskRepository
 A repository handleing typing tasks
 
 ``` swift
-var typingTaskRepository: TypingTaskRepository
+var typingTaskRepository: TypingTaskRepository 
 ```
 
 ### taskSolutionRepository
@@ -85,7 +85,7 @@ var typingTaskRepository: TypingTaskRepository
 A repository handleing task solutions
 
 ``` swift
-var taskSolutionRepository: TaskSolutionRepositoring
+var taskSolutionRepository: TaskSolutionRepositoring 
 ```
 
 ### taskDiscussionRepository
@@ -93,7 +93,7 @@ var taskSolutionRepository: TaskSolutionRepositoring
 A repository handleing task discussions
 
 ``` swift
-var taskDiscussionRepository: TaskDiscussionRepositoring
+var taskDiscussionRepository: TaskDiscussionRepositoring 
 ```
 
 ### taskResultRepository
@@ -101,7 +101,7 @@ var taskDiscussionRepository: TaskDiscussionRepositoring
 A repository handling task results
 
 ``` swift
-var taskResultRepository: TaskResultRepositoring
+var taskResultRepository: TaskResultRepositoring 
 ```
 
 ### lectureNoteRepository
@@ -109,7 +109,7 @@ var taskResultRepository: TaskResultRepositoring
 A repository handeling lecture notes
 
 ``` swift
-var lectureNoteRepository: LectureNoteRepository
+var lectureNoteRepository: LectureNoteRepository 
 ```
 
 ### lectureNoteTakingRepository
@@ -117,7 +117,7 @@ var lectureNoteRepository: LectureNoteRepository
 A repository handeling note taking
 
 ``` swift
-var lectureNoteTakingRepository: LectureNoteTakingSessionRepository
+var lectureNoteTakingRepository: LectureNoteTakingSessionRepository 
 ```
 
 ### lectureNoteRecapRepository
@@ -125,7 +125,7 @@ var lectureNoteTakingRepository: LectureNoteTakingSessionRepository
 A repository handeling lecture note recap sessions
 
 ``` swift
-var lectureNoteRecapRepository: LectureNoteRecapSessionRepository
+var lectureNoteRecapRepository: LectureNoteRecapSessionRepository 
 ```
 
 ### examRepository
@@ -133,7 +133,7 @@ var lectureNoteRecapRepository: LectureNoteRecapSessionRepository
 A repository handeling exams
 
 ``` swift
-var examRepository: ExamRepository
+var examRepository: ExamRepository 
 ```
 
 ### examSessionRepository
@@ -141,7 +141,7 @@ var examRepository: ExamRepository
 A repository handeling exam sessions
 
 ``` swift
-var examSessionRepository: ExamSessionRepository
+var examSessionRepository: ExamSessionRepository 
 ```
 
 ### resourceRepository
@@ -149,7 +149,7 @@ var examSessionRepository: ExamSessionRepository
 A repository handeling resources
 
 ``` swift
-var resourceRepository: ResourceRepository
+var resourceRepository: ResourceRepository 
 ```
 
 ### termRepository
@@ -157,5 +157,5 @@ var resourceRepository: ResourceRepository
 A repository handeling terms
 
 ``` swift
-var termRepository: TermRepository
+var termRepository: TermRepository 
 ```

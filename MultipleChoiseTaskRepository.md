@@ -3,7 +3,7 @@
 The functionality needed for handeling multiple choice tasks
 
 ``` swift
-public protocol MultipleChoiseTaskRepository: DeleteModelRepository
+public protocol MultipleChoiseTaskRepository: DeleteModelRepository 
 ```
 
 ## Inheritance

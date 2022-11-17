@@ -3,7 +3,7 @@
 A protocol defining the needed functionality for a repository handeling a `User`
 
 ``` swift
-public protocol UserRepository: ResetPasswordRepositoring
+public protocol UserRepository: ResetPasswordRepositoring 
 ```
 
 ## Inheritance
@@ -315,3 +315,9 @@ func verifyToken(for userID: User.ID) -> EventLoopFuture<User.VerifyEmail.Token>
 #### Parameters
 
   - userID: The id assosiated with the `User`
+
+### numberOfUsers()
+
+``` swift
+func numberOfUsers() -> EventLoopFuture<Int>
+```

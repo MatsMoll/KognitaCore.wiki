@@ -1,7 +1,15 @@
 # TestSessionRepresentable
 
 ``` swift
-public protocol TestSessionRepresentable
+public protocol TestSessionRepresentable 
+```
+
+## Default Implementations
+
+### `hasSubmitted`
+
+``` swift
+public var hasSubmitted: Bool 
 ```
 
 ## Requirements
@@ -9,31 +17,31 @@ public protocol TestSessionRepresentable
 ### userID
 
 ``` swift
-var userID: User.ID
+var userID: User.ID 
 ```
 
 ### testID
 
 ``` swift
-var testID: SubjectTest.ID
+var testID: SubjectTest.ID 
 ```
 
 ### submittedAt
 
 ``` swift
-var submittedAt: Date?
+var submittedAt: Date? 
 ```
 
 ### executedAt
 
 ``` swift
-var executedAt: Date?
+var executedAt: Date? 
 ```
 
 ### hasSubmitted
 
 ``` swift
-var hasSubmitted: Bool
+var hasSubmitted: Bool 
 ```
 
 ### requireID()

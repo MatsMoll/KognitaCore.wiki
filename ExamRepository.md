@@ -3,7 +3,7 @@
 The functionality for a repository handeling exams
 
 ``` swift
-public protocol ExamRepository
+public protocol ExamRepository 
 ```
 
 ## Requirements

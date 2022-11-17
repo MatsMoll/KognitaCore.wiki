@@ -1,7 +1,7 @@
 # CleaningError
 
 ``` swift
-public enum CleaningError
+public enum CleaningError: Error 
 ```
 
 ## Inheritance

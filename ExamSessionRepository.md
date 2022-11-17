@@ -1,7 +1,7 @@
 # ExamSessionRepository
 
 ``` swift
-public protocol ExamSessionRepository
+public protocol ExamSessionRepository 
 ```
 
 ## Requirements

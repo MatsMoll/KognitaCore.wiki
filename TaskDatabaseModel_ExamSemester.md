@@ -3,7 +3,7 @@
 The semester a exam was taken
 
 ``` swift
-public enum ExamSemester
+public enum ExamSemester: String, Codable 
 ```
 
   - fall: The fall
@@ -33,5 +33,5 @@ case spring
 ### `norwegianDescription`
 
 ``` swift
-var norwegianDescription: String
+public var norwegianDescription: String 
 ```

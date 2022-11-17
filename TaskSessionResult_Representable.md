@@ -1,7 +1,7 @@
 # TaskSessionResult.Representable
 
 ``` swift
-public struct Representable: TaskSubmitResultRepresentable
+public struct Representable: TaskSubmitResultRepresentable 
 ```
 
 ## Inheritance
@@ -13,23 +13,23 @@ public struct Representable: TaskSubmitResultRepresentable
 ### `result`
 
 ``` swift
-let result: TaskSessionResult
+public let result: TaskSessionResult
 ```
 
 ### `taskID`
 
 ``` swift
-let taskID: Task.ID
+public let taskID: Task.ID
 ```
 
 ### `timeUsed`
 
 ``` swift
-var timeUsed: TimeInterval?
+public var timeUsed: TimeInterval? 
 ```
 
 ### `score`
 
 ``` swift
-var score: Double
+public var score: Double 
 ```

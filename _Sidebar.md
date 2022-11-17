@@ -108,6 +108,47 @@
 <details>
 <summary>Global Functions</summary>
 
-  - [config(app:)](./config\(app:\))
+  - [config(app:)](./config\(app_\))
+
+</details>
+
+<details>
+<summary>Extensions</summary>
+
+  - [Application](./Application)
+  - [Comparable](./Comparable)
+  - [Date](./Date)
+  - [EventLoopFuture](./EventLoopFuture)
+  - [Exam](./Exam)
+  - [LectureNote.Create.Data](./LectureNote.Create.Data)
+  - [Model](./Model)
+  - [MultipleChoiceTask](./MultipleChoiceTask)
+  - [MultipleChoiceTask.Create.Data](./MultipleChoiceTask.Create.Data)
+  - [MultipleChoiceTaskChoice.Create.Data](./MultipleChoiceTaskChoice.Create.Data)
+  - [PracticeSession](./PracticeSession)
+  - [QueryBuilder](./QueryBuilder)
+  - [Request](./Request)
+  - [SQLSelectBuilder](./SQLSelectBuilder)
+  - [Sequence](./Sequence)
+  - [Strideable](./Strideable)
+  - [String](./String)
+  - [Subject](./Subject)
+  - [SubjectTest](./SubjectTest)
+  - [Subtopic](./Subtopic)
+  - [TaskDiscussion](./TaskDiscussion)
+  - [TaskDiscussion.Create](./TaskDiscussion.Create)
+  - [TaskDiscussionResponse](./TaskDiscussionResponse)
+  - [TaskResult](./TaskResult)
+  - [TaskSolution](./TaskSolution)
+  - [TestSession](./TestSession)
+  - [Topic](./Topic)
+  - [TypingTask](./TypingTask)
+  - [TypingTask.Create.Data](./TypingTask.Create.Data)
+  - [User](./User)
+  - [User.Create.Data](./User.Create.Data)
+  - [User.ResetPassword](./User.ResetPassword)
+  - [User.ResetPassword.Token](./User.ResetPassword.Token)
+  - [User.VerifyEmail.Token](./User.VerifyEmail.Token)
+  - [User.VerifyEmail.Token.DatabaseModel](./User.VerifyEmail.Token.DatabaseModel)
 
 </details>

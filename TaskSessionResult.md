@@ -3,7 +3,7 @@
 A protocol for a task tha can be practiced on
 
 ``` swift
-public final class TaskSessionResult<T: Content>: Content, TaskSubmitResultable
+public final class TaskSessionResult<T: Content>: Content, TaskSubmitResultable 
 ```
 
 ## Inheritance
@@ -15,17 +15,17 @@ public final class TaskSessionResult<T: Content>: Content, TaskSubmitResultable
 ### `score`
 
 ``` swift
-let score: Double
+public let score: Double
 ```
 
 ### `progress`
 
 ``` swift
-var progress: Double
+public var progress: Double
 ```
 
 ### `result`
 
 ``` swift
-let result: T
+public let result: T
 ```

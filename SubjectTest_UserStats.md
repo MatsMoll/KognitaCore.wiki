@@ -1,7 +1,7 @@
 # SubjectTest.UserStats
 
 ``` swift
-public struct UserStats: Codable
+public struct UserStats: Codable 
 ```
 
 ## Inheritance

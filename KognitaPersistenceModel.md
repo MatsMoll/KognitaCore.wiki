@@ -3,19 +3,27 @@
 A protocol that defines a Model to be used in Kognita
 
 ``` swift
-public protocol KognitaPersistenceModel: Model
+public protocol KognitaPersistenceModel: Model 
 ```
 
 ## Inheritance
 
 `Model`
 
+## Default Implementations
+
+### `schema`
+
+``` swift
+public static var schema: String 
+```
+
 ## Requirements
 
 ### tableName
 
 ``` swift
-var tableName: String
+static var tableName: String 
 ```
 
 ### createdAt
@@ -23,7 +31,7 @@ var tableName: String
 Creation at data
 
 ``` swift
-var createdAt: Date?
+var createdAt: Date? 
 ```
 
 ### updatedAt
@@ -31,5 +39,5 @@ var createdAt: Date?
 Updated at data
 
 ``` swift
-var updatedAt: Date?
+var updatedAt: Date? 
 ```

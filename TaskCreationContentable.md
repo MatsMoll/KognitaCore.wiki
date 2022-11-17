@@ -1,7 +1,21 @@
 # TaskCreationContentable
 
 ``` swift
-public protocol TaskCreationContentable
+public protocol TaskCreationContentable 
+```
+
+## Default Implementations
+
+### `basicValidations(_:)`
+
+``` swift
+public static func basicValidations(_ validations: inout Validations) 
+```
+
+### `validations(_:)`
+
+``` swift
+public static func validations(_ validations: inout Validations) 
 ```
 
 ## Requirements
@@ -9,25 +23,25 @@ public protocol TaskCreationContentable
 ### description
 
 ``` swift
-var description: String?
+var description: String? 
 ```
 
 ### question
 
 ``` swift
-var question: String
+var question: String 
 ```
 
 ### isTestable
 
 ``` swift
-var isTestable: Bool
+var isTestable: Bool 
 ```
 
 ### isDraft
 
 ``` swift
-var isDraft: Bool
+var isDraft: Bool 
 ```
 
 ### examID
@@ -35,5 +49,13 @@ var isDraft: Bool
 The semester of the exam
 
 ``` swift
-var examID: Exam.ID?
+var examID: Exam.ID? 
+```
+
+### resources
+
+The resources assosiated with a task
+
+``` swift
+var resources: [Resource.Create] 
 ```

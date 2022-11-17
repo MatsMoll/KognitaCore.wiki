@@ -1,7 +1,7 @@
 # PracticeSessionRepresentable
 
 ``` swift
-public protocol PracticeSessionRepresentable: Codable
+public protocol PracticeSessionRepresentable: Codable 
 ```
 
 ## Inheritance
@@ -13,31 +13,31 @@ public protocol PracticeSessionRepresentable: Codable
 ### id
 
 ``` swift
-var id: Int?
+var id: Int? 
 ```
 
 ### userID
 
 ``` swift
-var userID: User.ID
+var userID: User.ID 
 ```
 
 ### createdAt
 
 ``` swift
-var createdAt: Date?
+var createdAt: Date? 
 ```
 
 ### endedAt
 
 ``` swift
-var endedAt: Date?
+var endedAt: Date? 
 ```
 
 ### numberOfTaskGoal
 
 ``` swift
-var numberOfTaskGoal: Int
+var numberOfTaskGoal: Int 
 ```
 
 ### requireID()

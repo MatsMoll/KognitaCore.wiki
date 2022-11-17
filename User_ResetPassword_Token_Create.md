@@ -1,7 +1,7 @@
 # User.ResetPassword.Token.Create
 
 ``` swift
-public enum Create
+public enum Create 
 ```
 
 ## Nested Type Aliases

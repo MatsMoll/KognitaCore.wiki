@@ -1,7 +1,7 @@
 # SubjectTest.DetailedResult
 
 ``` swift
-public struct DetailedResult: Content
+public struct DetailedResult: Content 
 ```
 
 ## Inheritance

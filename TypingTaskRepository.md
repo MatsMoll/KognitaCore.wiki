@@ -3,7 +3,7 @@
 The functionality needed to handle typing tasks
 
 ``` swift
-public protocol TypingTaskRepository: DeleteModelRepository
+public protocol TypingTaskRepository: DeleteModelRepository 
 ```
 
 ## Inheritance

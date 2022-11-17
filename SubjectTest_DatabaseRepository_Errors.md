@@ -1,7 +1,7 @@
 # SubjectTest.DatabaseRepository.Errors
 
 ``` swift
-public enum Errors
+public enum Errors: Error 
 ```
 
 ## Inheritance
